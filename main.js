@@ -14,7 +14,7 @@
       revealed.forEach(function (el) { el.classList.add('is-visible'); });
     } else {
       var io = new IntersectionObserver(function (entries) {
-        sections.forEach(function (entry) {
+        entries.forEach(function (entry) {
           if (entry.isIntersecting) {
             entry.target.classList.add('is-visible');
             io.unobserve(entry.target);

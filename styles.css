@@ -1,4 +1,4 @@
-/* Whitcombe & Harrow — archival light editorial */
+/* Whitcombe & Harrow — archival light editorial (corrected) */
 :root{--paper:#f7f3ec;--paper-raised:#efe9dc;--paper-deep:#e9e1d0;--ink:#191c20;--ink-panel:#1b1e22;--ink-soft:#43484f;--muted:#555a61;--muted-dark:#a8acb4;--ivory:#f4efe4;--oxblood:#7a2e2e;--brass:#7c622a;--brass-bright:#c9ae63;--rule:rgba(25,28,32,.18);--rule-dark:rgba(244,239,228,.22);--serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;--sans:"Work Sans","Segoe UI",system-ui,-apple-system,sans-serif;--shadow:0 10px 28px rgba(25,28,32,.10)}
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -96,7 +96,6 @@ section[id]{padding:104px 0}
 .faq summary::-webkit-details-marker{display:none}
 .faq summary::after{content:"+";position:absolute;right:6px;top:50%;transform:translateY(-50%);font-family:var(--sans);font-size:24px;font-weight:400;color:var(--brass);transition:transform .2s ease}
 .faq details[open] summary::after{transform:translateY(-50%) rotate(45deg)}
-.faq .answer{color:var(--ink-soft);pretty;max-width:66ch}
 .faq .answer{color:var(--ink-soft);padding-bottom:24px;max-width:66ch}
 .contact{background:var(--paper-raised);border-top:1px solid var(--rule)}
 .contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:start}
